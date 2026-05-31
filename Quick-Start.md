@@ -1,12 +1,12 @@
-## Quick Start
+# Quick Start
 
-Install:
+## Installation
 
 ```bash
 pip install exebuilder
 ```
 
-Build:
+## Build a Python file
 
 ```python
 from exebuilder import build
@@ -14,13 +14,13 @@ from exebuilder import build
 build("main.py")
 ```
 
-Output:
+## Output
 
 ```text
 dist/main.exe
 ```
 
-## Example
+## Alternative Syntax
 
 ```python
 import exebuilder
