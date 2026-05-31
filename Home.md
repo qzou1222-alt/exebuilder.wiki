@@ -5,14 +5,13 @@ Welcome to the ExeBuilder Wiki!
 `exebuilder` is a simple EXE builder based on PyInstaller.
 
 ## Quick Links
+[[Quick Start]]
 
 [[FAQ]]
 
 [[Release History]]
 
 [[Installation]] (Coming Soon)
-
-[[Quick Start]] (Coming Soon)
 
 [[Reference]] (Coming Soon)
 
