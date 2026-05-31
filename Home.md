@@ -11,7 +11,7 @@ Welcome to the ExeBuilder Wiki!
 
 [[Release History]]
 
-[[Installation]] (Coming Soon)
+[[Installation]]
 
 [[Reference]] (Coming Soon)
 
